@@ -1,0 +1,32 @@
+# =============================================================================
+# requirements.txt — Financial Multi-Agent System
+# =============================================================================
+
+# ── LangGraph & LangChain Core ─────────────────────────────────────────────
+langgraph
+langchain
+langchain-openai
+langchain-core
+langchain-community
+
+# ── OpenAI ─────────────────────────────────────────────────────────────────
+openai
+
+# ── FastAPI + Server ───────────────────────────────────────────────────────
+fastapi
+uvicorn[standard]
+
+# ── Streamlit UI ───────────────────────────────────────────────────────────
+streamlit>=1.35.0
+
+# ── Financial Data ─────────────────────────────────────────────────────────
+yfinance
+pandas
+
+# ── Pydantic + Settings ────────────────────────────────────────────────────
+pydantic
+pydantic-settings
+
+# ── Utilities ──────────────────────────────────────────────────────────────
+python-dotenv
+requests
